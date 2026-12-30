@@ -7,16 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.1]
+## [0.1.2] - 2026-12-29
+
+- Updated dependencies to the latest versions.
+
+## [0.1.1] - 2026-08-11
 
 - Increased chunk size from 1024 to 16384 (2^14) in the _send() method of mtm.ts
   to increase the speed of sending.
 
-## [0.1.0]
+## [0.1.0] - 2026-06-04
 
 - Added additional parameter to customRunObject() and runCustom() to pass the filename.
 
-## [0.0.1]
+## [0.0.1] - 2026-01-09
 
 ### Changed
 
@@ -27,7 +31,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Changed from tslint to eslint
 - Changed from jest to node unit tests
 
-[Unreleased]: https://github.com/ing-bank/psl-parser/compare/v0.1.1...HEAD
-[0.1.1]: https://github.com/ing-bank/psl-parser/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/ing-bank/psl-parser/compare/v0.0.1...v0.1.0
-[0.0.1]: https://github.com/ing-bank/psl-parser/compare/4814107ce1840d92c2ab0de99e31887014453d4c...v0.0.1
+[Unreleased]: https://github.com/ing-bank/profile-connector/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/ing-bank/profile-connector/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/ing-bank/profile-connector/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/ing-bank/profile-connector/compare/v0.0.1...v0.1.0
+[0.0.1]: https://github.com/ing-bank/profile-connector/compare/4814107ce1840d92c2ab0de99e31887014453d4c...v0.0.1
